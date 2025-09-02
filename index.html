@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Aesthetic Tech Portfolio</title>
+  <meta name="description" content="Clean, aesthetic, tech-inspired portfolio with gradient background, glassmorphism and particles."/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner container">
+      <div class="brand">Rockstar<span class="grad">.dev</span></div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- HERO -->
+ <!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <!-- Profile Photo -->
+    <div class="profile-pic">
+      <img src="images/passport.jpg" alt="My Photo">
+    </div>
+    <div class="pill" style="display:inline-block">BCA Student • Developer</div>
+    <h1>Building <span class="grad">clean, modern</span> &
+      <span class="grad">aesthetic</span> tech experiences</h1>
+    <p>I create practical apps, polished UIs, and efficient systems. Passionate about .NET, Flutter, Python and cloud.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">View Projects</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </div>
+    <div class="hero-badges">
+      <span class="pill">HTML</span>
+      <span class="pill" style="background:linear-gradient(135deg,var(--c2),var(--c3)); color:#0b0f1c">CSS</span>
+      <span class="pill" style="background:linear-gradient(135deg,var(--c1),var(--c4)); color:#0b0f1c">JavaScript</span>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h3 style="margin:0">Latest Project</h3>
+    <p class="meta">A Windows QR Ticket Generator with thermal printer support</p>
+    <div class="thumb"></div>
+    <div class="tagset">
+      <span class="tag">.NET</span>
+      <span class="tag">SQLite</span>
+      <span class="tag">QR</span>
+    </div>
+  </div>
+</section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="reveal">
+      <div class="grid" style="grid-template-columns: 1.2fr 1fr; align-items: center;">
+        <div class="card">
+          <h3>About Me</h3>
+          <p class="meta">I’m a BCA student who loves turning ideas into usable products. Focused on writing clean code, shipping projects, and learning by building.</p>
+          <div class="tagset">
+            <span class="tag">.NET</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Highlights</h3>
+          <ul style="margin:8px 0 0 18px; line-height:1.8">
+            <li>Ticketing app with QR payments</li>
+            <li>Flutter-only mobile UI with Firebase sync</li>
+            <li>Jarvis-style desktop assistant (voice + TTS)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="reveal">
+      <h2 class="grad" style="font-family:'Space Grotesk',sans-serif; margin:0 0 14px;">Skills</h2>
+      <div class="skills">
+        <span class="skill b">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill b">JavaScript</span>
+        <span class="skill">C/C++</span>
+        <span class="skill">Python</span>
+        <span class="skill b">.NET</span>
+        <span class="skill">Flutter</span>
+        <span class="skill">MySQL</span>
+        <span class="skill">SQLite</span>
+        <span class="skill">Git/GitHub</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="reveal">
+      <h2 class="grad" style="font-family:'Space Grotesk',sans-serif; margin:0 0 14px;">Featured Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb"></div>
+          <h3>Bus Ticket Generator</h3>
+          <p class="meta">Windows desktop app to generate tickets with QR for payments and print via thermal printer.</p>
+          <div class="tagset"><span class="tag">.NET</span><span class="tag">SQLite</span><span class="tag">QR</span></div>
+        </article>
+        <article class="card">
+          <div class="thumb"></div>
+          <h3>Water Tanker Alert</h3>
+          <p class="meta">Flutter app that notifies receivers when a tanker is within 700m by syncing live location.</p>
+          <div class="tagset"><span class="tag">Flutter</span><span class="tag">Firebase</span></div>
+        </article>
+        <article class="card">
+          <div class="thumb"></div>
+          <h3>Jarvis Assistant UI</h3>
+          <p class="meta">PyQt5 voice assistant with speech recognition, TTS and animated UI status.</p>
+          <div class="tagset"><span class="tag">Python</span><span class="tag">PyQt5</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="reveal">
+      <h2 class="grad" style="font-family:'Space Grotesk',sans-serif; margin:0 0 14px;">Contact</h2>
+      <div class="contact">
+        <form class="card" onsubmit="event.preventDefault(); alert('Thanks! I\'ll get back to you.'); this.reset();">
+          <div>
+            <label>Name</label>
+            <input required placeholder="Your name"/>
+          </div>
+          <div>
+            <label style="margin-top:10px; display:block;">Email</label>
+            <input type="email" required placeholder="you@example.com"/>
+          </div>
+          <div>
+            <label style="margin-top:10px; display:block;">Message</label>
+            <textarea required placeholder="Say hello..." ></textarea>
+          </div>
+          <div style="margin-top: 10px;">
+            <button class="btn primary" type="submit">Send Message</button>
+          </div>
+        </form>
+        <div class="card">
+          <h3>Connect</h3>
+          <p class="meta">Prefer email or socials? I’m easy to reach.</p>
+          <div class="tagset">
+            <a class="btn" href="mailto:karanbhalerao1010@gmail.com">Email</a>
+            <a class="btn" href="https://github.com/kbmatrix000">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/karan-bhalerao-7b200627b/">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 My World
+  </footer>
+ <script src="script.js"></script>
+  
+</body>
+</html>
